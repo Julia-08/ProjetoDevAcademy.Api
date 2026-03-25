@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projeto Dev Academy</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <h1>Register</h1>
+
+    <div id="message-box"></div>
+
+    <form class="informacoes" id="login-form">
+      <label for="nome">Digite seu Nome:</label>
+      <input 
+      type="text" 
+      name="nome" id="nome" 
+      placeholder="Ex: Julia " 
+      />
+
+      <label for="userName">Digite seu UserName</label>
+      <input
+        type="text"
+        name="userName"
+        id="userName"
+        placeholder="Ex: julia@teste.com"
+      />
+
+      <select name="role" id="role" required>
+        <option value="">Selecione um Role</option>
+        <option value="">Administrador</option>
+        <option value="">Professor</option>
+                    
+      </select>
+
+      <label for="password">Digite seu Password</label>
+      <input type="text"
+       name="password" 
+       id="password" 
+       placeholder="Ex: ******"
+        />
+
+        <label for="password">Confirme seu Password</label>
+      <input type="text"
+       name="password" 
+       id="confirmapassword" 
+       placeholder="Ex: ******"
+        />
+
+      <button id="btn" type="submit">Enviar</button>
+    </form>
+
+    <div class="nav-link-container">
+        <span>Já tem uma conta?</span>
+        <a href="index2.html">Entrar</a>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

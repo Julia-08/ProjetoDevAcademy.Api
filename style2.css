@@ -1,0 +1,101 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Corpo */
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #ee99d2, #a18cd1);
+}
+
+/* Container do login */
+#login-section {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  width: 320px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Título */
+#login-section h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #a18cd1;
+}
+
+/* Labels */
+#login-section label {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #333;
+}
+
+/* Inputs */
+#login-section input {
+  margin-top: 5px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: 0.3s;
+}
+
+/* Focus */
+#login-section input:focus {
+  border-color: #a18cd1;
+  box-shadow: 0 0 5px rgba(161, 140, 209, 0.5);
+}
+
+/* Botão */
+#login-section button {
+  margin-top: 20px;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background-color: #a18cd1;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Hover botão */
+#login-section button:hover {
+  background-color: #8e7cc3;
+}
+
+/* Link inferior */
+.nav-link-container {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.nav-link-container span {
+  color: #555;
+}
+
+.nav-link-container a {
+  color: #a18cd1;
+  font-weight: bold;
+  text-decoration: none;
+  margin-left: 5px;
+}
+
+.nav-link-container a:hover {
+  text-decoration: underline;
+}
+
+.hidden{
+  display: none !important;
+}
